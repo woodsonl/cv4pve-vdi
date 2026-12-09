@@ -24,7 +24,7 @@ internal sealed class Program
             ShutdownMode = ShutdownMode.OnLastWindowClose
         };
 
-        var builder = AppBuilder.Configure<Application>()
+        var builder = AppBuilder.Configure(() => new Application { Name = "cv4pve-vdi" })
                                 .UsePlatformDetect()
                                 .SetupWithLifetime(lifetime);
 
